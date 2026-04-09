@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>マニュアル</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+    background: #f5f5f5;
+  }
+  .page {
+    max-width: 860px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+    overflow: hidden;
+  }
+  .header {
+    background: #2563eb;
+    color: #fff;
+    padding: 32px 40px;
+  }
+  .header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+  }
+  .header p {
+    margin-top: 6px;
+    font-size: 14px;
+    opacity: 0.85;
+  }
+  .notice {
+    background: #fffbea;
+    border-left: 4px solid #f59e0b;
+    margin: 32px 40px 0;
+    padding: 14px 18px;
+    border-radius: 0 8px 8px 0;
+    font-size: 14px;
+    color: #78350f;
+  }
+  .notice a {
+    color: #2563eb;
+    word-break: break-all;
+  }
+  .content {
+    padding: 32px 40px 48px;
+  }
+  .step {
+    margin-bottom: 48px;
+  }
+  .step-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e5e7eb;
+  }
+  .step-num {
+    width: 36px;
+    height: 36px;
+    background: #2563eb;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .step-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1e293b;
+  }
+  .step-body {
+    font-size: 15px;
+    color: #444;
+    padding-left: 50px;
+  }
+  .step-body p {
+    margin-bottom: 8px;
+  }
+  .step-body a {
+    color: #2563eb;
+    word-break: break-all;
+  }
+  /* 画像エリア */
+  .img-block {
+    margin: 16px 0;
+    border: 2px dashed #d1d5db;
+    border-radius: 8px;
+    background: #f9fafb;
+    padding: 8px;
+    text-align: center;
+    position: relative;
+  }
+  .img-block img {
+    max-width: 100%;
+    border-radius: 6px;
+    display: block;
+    margin: 0 auto;
+  }
+  .img-block.placeholder {
+    padding: 32px 16px;
+    color: #9ca3af;
+    font-size: 14px;
+  }
+  .img-block.placeholder::before {
+    content: '🖼 ここに画像を挿入';
+    display: block;
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+  .img-caption {
+    font-size: 13px;
+    color: #6b7280;
+    margin-top: 6px;
+    text-align: center;
+  }
+  /* サブセクション */
+  .sub-section {
+    margin-top: 20px;
+    margin-bottom: 8px;
+  }
+  .sub-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1e40af;
+    background: #eff6ff;
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 20px;
+    margin-bottom: 8px;
+  }
+  .bullet {
+    padding-left: 18px;
+    margin-bottom: 6px;
+    position: relative;
+  }
+  .bullet::before {
+    content: '・';
+    position: absolute;
+    left: 0;
+    color: #2563eb;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="header">
+    <h1>操作マニュアル</h1>
+    <p>Google Workspace 利用手順</p>
+  </div>
+
+  <div class="notice">
+    ⚠️ <strong>事前準備：</strong>今登録しているブックマークをそのまま利用したい場合は、ブックマークのエクスポートをしておいてください。<br>
+    参考：<a href="https://held-mimosa-64c.notion.site/33a4bf837e27805198edd01b1e350966?source=copy_link" target="_blank">https://held-mimosa-64c.notion.site/33a4bf837e27805198edd01b1e350966</a>
+  </div>
+
+  <div class="content">
+
+    <!-- STEP 1 -->
+    <div class="step">
+      <div class="step-header">
+        <div class="step-num">1</div>
+        <div class="step-title">ログイン</div>
+      </div>
+      <div class="step-body">
+        <p>infoアドレスではなく、<strong>各教室のGoogleアカウント</strong>でログインしてください（現在お使いのアドレスと同じです）。</p>
+        <!-- 画像エリア：src属性にファイルパスを入力してください -->
+        <div class="img-block">
+          <!-- 画像を使う場合は下の行のコメントを外し、src="ファイル名.png" に変更 -->
+          <!-- <img src="login.png" alt="ログイン画面"> -->
+          <div class="placeholder">ログイン画面のスクリーンショットをここに挿入してください</div>
+        </div>
+        <p class="img-caption">ログイン画面</p>
+      </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="step">
+      <div class="step-header">
+        <div class="step-num">2</div>
+        <div class="step-title">ブックマーク移行</div>
+      </div>
+      <div class="step-body">
+        <p>今登録しているブックマークをそのまま利用したい場合は、ブックマークの移行を行ってください。</p>
+        <p>手順はこちら：<a href="https://held-mimosa-64c.notion.site/33a4bf837e27805198edd01b1e350966?source=copy_link" target="_blank">ブックマーク移行手順（Notion）</a></p>
+        <!-- 画像エリア -->
+        <div class="img-block">
+          <!-- <img src="bookmark.png" alt="ブックマーク移行"> -->
+          <div class="placeholder">ブックマーク移行手順の画像をここに挿入してください</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="step">
+      <div class="step-header">
+        <div class="step-num">3</div>
+        <div class="step-title">イベント参加 / 作成</div>
+      </div>
+      <div class="step-body">
+        <p>会議やエリア会議のイベント作成・参加の際に使用します。</p>
+        <p class="bullet">全社会議など全社員に関する内容は、<strong>本部側</strong>で設定を行います。</p>
+
+        <div class="sub-section">
+          <div class="sub-title">スケジュール参加</div>
+          <p>カレンダーから直接入ります。</p>
+          <!-- 画像エリア -->
+          <div class="img-block">
+            <!-- <img src="calendar-join.png" alt="カレンダーからスケジュール参加"> -->
+            <div class="placeholder">カレンダー画面のスクリーンショットをここに挿入してください</div>
+          </div>
+          <p class="img-caption">カレンダーからスケジュールに参加する画面</p>
+        </div>
+
+        <div class="sub-section">
+          <div class="sub-title">スケジュール作成の方法（エリア会議などで使用）</div>
+          <p>詳しい手順はこちらを参照してください：</p>
+          <p><a href="https://www.g-workspace.jp/googleworkspace-reference/calendar/creating-newschedule/" target="_blank">https://www.g-workspace.jp/googleworkspace-reference/calendar/creating-newschedule/</a></p>
+          <!-- 画像エリア -->
+          <div class="img-block">
+            <!-- <img src="calendar-create.png" alt="スケジュール作成"> -->
+            <div class="placeholder">スケジュール作成画面のスクリーンショットをここに挿入してください</div>
+          </div>
+          <p class="img-caption">スケジュール作成画面</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- /content -->
+</div><!-- /page -->
+</body>
+</html>
